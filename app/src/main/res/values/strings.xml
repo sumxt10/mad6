@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">mad6</string>
+    <string name="experiment_title">Experiment 6: Fetch and Display REST API Data</string>
+    <string name="posts_endpoint">Endpoint: https://jsonplaceholder.typicode.com/posts (GET)</string>
+    <string name="http_method_get">HTTP Method: GET</string>
+    <string name="response_json">Response Format: JSON</string>
+    <string name="extracted_fields">Extracted Fields: title, body</string>
+    <string name="error_loading_posts">Could not load posts.</string>
+    <string name="retry">Retry</string>
+    <string name="error_loading_posts_with_reason">Could not load posts: %1$s</string>
+    <string name="posts_count_zero">Posts Loaded: 0</string>
+    <string name="posts_count">Posts Loaded: %1$d</string>
+    <string name="post_meta">Post #%1$d - User #%2$d</string>
+    <string name="post_detail_title">Post Details</string>
+    <string name="meta_label">Metadata</string>
+</resources>

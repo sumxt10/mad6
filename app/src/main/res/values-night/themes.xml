@@ -1,0 +1,6 @@
+<resources>
+    <!-- Use the same light theme in night configuration to disable dark mode. -->
+    <style name="Base.Theme.Mad6" parent="Theme.Material3.Light.NoActionBar">
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+</resources>
